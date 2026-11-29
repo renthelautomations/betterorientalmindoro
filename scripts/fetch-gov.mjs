@@ -20,7 +20,12 @@ async function get(name, path) {
   if (process.env.GOV_HTML_DIR) return readFileSync(`${process.env.GOV_HTML_DIR}/${name}`, "utf8");
   if (!first) await sleep(1000);
   first = false;
-  const r = await fetch(BASE + path, { headers: { "user-agent": UA } });
+  let r;
+  for (let i = 0; i < 4; i++) { // source site returns a transient 5xx now and then
+    r = await fetch(BASE + path, { headers: { "user-agent": UA } });
+    if (r.status < 500) break;
+    await sleep(3000 * (i + 1));
+  }
   if (!r.ok) throw new Error(`${path} ${r.status}`);
   return r.text();
 }
@@ -69,7 +74,7 @@ const write = (name, source, items) => {
       const summary = text(g("description")).replace(/\s*\[…\]$/, "").replace(/^[A-Za-z]+ \d{1,2}, \d{4} \| /, "").replace(/^\S+ by [A-Z]{2,}\s+/, "");
       return {
         title: text(g("title")), link: text(g("link")), date: isNaN(d) ? null : d.toISOString(), language: lang,
-        summary: summary.length > 200 ? summary.slice(0, 199).trimEnd() + "…" : summary || null,
+        summary: [...summary].length > 200 ? [...summary].slice(0, 199).join("").trimEnd() + "…" : summary || null,
       };
     });
   const items = [
