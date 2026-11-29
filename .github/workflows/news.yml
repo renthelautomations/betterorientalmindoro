@@ -1,6 +1,6 @@
 name: Daily news
 on:
-  schedule: [{ cron: "0 22 * * *" }] # 06:00 Manila
+  schedule: [{ cron: "0 22 * * 0" }] # 06:00 Manila, Mondays
   workflow_dispatch:
 permissions:
   contents: write

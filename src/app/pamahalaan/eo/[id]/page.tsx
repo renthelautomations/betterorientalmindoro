@@ -10,7 +10,7 @@ import { TopicChip } from "@/components/site/GovDocBits";
 import { TOPIC_LOOK } from "@/components/site/govDocLook";
 
 export function generateStaticParams() {
-  return getEo().items.map((e) => ({ id: e.id }));
+  return getEo().items.slice(0, 20).map((e) => ({ id: e.id }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/pamahalaan/eo/[id]">): Promise<Metadata> {

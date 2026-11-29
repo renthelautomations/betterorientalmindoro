@@ -11,8 +11,9 @@ import { Crumbs, Sec, StatusBadge, iconFor, peso, statusLook } from "@/component
 import { getMunicipality } from "@/lib/municipalities";
 import { cleanTitle, durationDays, projectDigest, getProject, getProjects } from "@/lib/projects";
 
+// Long-tail pages render on first visit and are then cached; prerendering all of them blew the free-tier ISR quota.
 export function generateStaticParams() {
-  return getProjects().map((p) => ({ id: p.id }));
+  return getProjects().slice(0, 40).map((p) => ({ id: p.id }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/proyekto/[id]">): Promise<Metadata> {

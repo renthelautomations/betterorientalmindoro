@@ -11,7 +11,7 @@ import { KindChip } from "@/components/site/GovDocBits";
 import { CARD, KIND_LOOK } from "@/components/site/govDocLook";
 
 export function generateStaticParams() {
-  return getReports().items.map((r) => ({ id: r.id }));
+  return getReports().items.slice(0, 20).map((r) => ({ id: r.id }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/pamahalaan/ulat/[id]">): Promise<Metadata> {
