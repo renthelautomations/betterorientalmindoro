@@ -1,14 +1,14 @@
 <div align="center">
 
-# Better Oriental Mindoro
+<img src="docs/assets/banner.svg" alt="Better Oriental Mindoro: a civic portal with the MaHalTaNa pennants for Mangyan, Mount Halcon, Tamaraw and Naujan Lake" width="100%">
 
-**A free, volunteer-led civic portal for the Province of Oriental Mindoro, Philippines.**
+**A free, volunteer-led civic portal for the Province of Oriental Mindoro, Philippines.**<br>
 Find services and hotlines. See how public money and projects reach your town.
 
-[![Live site](https://img.shields.io/badge/live-betterorientalmindoro.org-1f6feb)](https://betterorientalmindoro.org)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![Next.js 16](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org)
-[![Part of BetterGov.PH](https://img.shields.io/badge/BetterGov.PH-LGU%20directory-d2402f)](https://github.com/jmacj/better-lgu-directory)
+[![Live site](https://img.shields.io/badge/live-betterorientalmindoro.org-2b4fa3?style=for-the-badge)](https://betterorientalmindoro.org)
+[![BetterGov.PH](https://img.shields.io/badge/BetterGov.PH-LGU%20directory-d2402f?style=for-the-badge)](https://github.com/jmacj/better-lgu-directory)
+[![License: MIT](https://img.shields.io/badge/license-MIT-3aa65b?style=for-the-badge)](LICENSE)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-1b2a4a?style=for-the-badge)](https://nextjs.org)
 
 [Live site](https://betterorientalmindoro.org) · [Report an issue](https://github.com/renthelautomations/betterorientalmindoro/issues/new) · [Contribute](#contributing)
 
@@ -20,7 +20,20 @@ Find services and hotlines. See how public money and projects reach your town.
 
 Better Oriental Mindoro brings scattered public information about the province into one fast, bilingual (English / Filipino) site. It is part of the [BetterGov.PH](https://bettergov.ph) initiative and is listed in the [BetterGov LGU directory](https://github.com/jmacj/better-lgu-directory) as the provincial portal.
 
-Its story and tagline is **MaHalTaNa**, the four icons of the province: **Ma**ngyan, Mount **Hal**con, **Ta**maraw and **Na**ujan Lake.
+## MaHalTaNa
+
+The site's story and tagline is **MaHalTaNa**, the four icons of the province. They are the four pennants above and the four colors used across the site.
+
+| | Icon | What it stands for |
+|---|---|---|
+| 🟦 **Ma** | Mangyan | The indigenous peoples of Mindoro |
+| 🟩 **Hal** | Mount Halcon | The mountain and the province's best-known climb |
+| 🟥 **Ta** | Tamaraw | The rare dwarf buffalo found only on Mindoro |
+| 🔷 **Na** | Naujan Lake | The largest lake in the province |
+
+Each has its own page on the site: [/ma](https://betterorientalmindoro.org/ma) · [/hal](https://betterorientalmindoro.org/hal) · [/ta](https://betterorientalmindoro.org/ta) · [/na](https://betterorientalmindoro.org/na). The Mangyan page stays a placeholder until the communities approve its content.
+
+<img src="docs/assets/divider.svg" alt="" width="100%" height="6">
 
 ## Features
 
@@ -36,6 +49,8 @@ Its story and tagline is **MaHalTaNa**, the four icons of the province: **Ma**ng
 
 Full route list: [docs/sections.md](docs/sections.md).
 
+<img src="docs/assets/divider.svg" alt="" width="100%" height="6">
+
 ## Principles
 
 - **Sourced.** Every number links to where it came from.
@@ -43,6 +58,8 @@ Full route list: [docs/sections.md](docs/sections.md).
 - **Pointers, not accusations.** Automatic notes and surname patterns are things to check. They are never allegations against any office, official or business.
 - **Private.** No cookies, no personal data. Business names only; owners and officers are not repeated.
 - **Respectful of culture.** Mangyan content is published only with community approval and credit.
+
+<img src="docs/assets/divider.svg" alt="" width="100%" height="6">
 
 ## Architecture
 
@@ -64,6 +81,8 @@ The site never calls an upstream service at runtime. Data is snapshotted into th
 | Tests | [Vitest](https://vitest.dev) for data and logic |
 | Hosting | [Vercel](https://vercel.com) with cookie-free Web Analytics |
 | Document reading | Optional Python (PyMuPDF, RapidOCR) for scanned PDFs |
+
+<img src="docs/assets/divider.svg" alt="" width="100%" height="6">
 
 ## Getting started
 
@@ -106,6 +125,8 @@ docs/             data reference, routes, design kit sync, translation review
 ## Translations
 
 Interface strings are `[English, Filipino]` pairs in `src/lib/i18n/dict/`. A test requires both. The Filipino drafts need review by native speakers: run `node scripts/export-translations.mjs` for the review list.
+
+<img src="docs/assets/divider.svg" alt="" width="100%" height="6">
 
 ## Contributing
 
