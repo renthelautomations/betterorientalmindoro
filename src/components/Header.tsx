@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import Logo from "./Logo";
 
 // Add a route here and it appears in the header; the nav wraps on narrow screens.

@@ -4,7 +4,7 @@ import GovProcList from "./GovProcList";
 import { abcTotal, countsByMonth, countsDesc, fmtMonth, funnel, phpShort, years } from "@/lib/gov-proc";
 import { getCards, getDocs } from "@/lib/gov-proc-data";
 import { getMunicipalities } from "@/lib/municipalities";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 
 /** Procurement tab: totals, four charts, then the filterable list of project cards. Server component; only the list is client-side. */
 export default function GovProcurement() {

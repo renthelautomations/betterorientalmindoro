@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import HalconScroll from "@/components/kit/HalconScroll";
 import NaujanScroll from "@/components/kit/NaujanScroll";
 import { HeroBg, Divider } from "@/components/kit/Motifs";

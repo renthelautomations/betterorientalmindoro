@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { pageWindow } from "@/lib/projects";
 import { T } from "@/lib/i18n/i18n";
 import { PageInput } from "./PagerInput";

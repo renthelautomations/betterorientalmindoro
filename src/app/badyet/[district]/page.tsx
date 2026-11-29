@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { notFound } from "next/navigation";
 import { BadyetNotes, DISTRICT_LOOK, GaaBars, NO_SPEND, PatternBand, NoSpendBanner, ProportionBar, RepRow, VersionsPair } from "@/components/site/BadyetDistrict";
 import KitIcon from "@/components/kit/KitIcon";

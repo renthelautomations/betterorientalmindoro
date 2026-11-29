@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Logo from "@/components/Logo";

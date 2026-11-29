@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { Crumbs, Title } from "@/components/site/FinanceBits";
 import KitIcon from "@/components/kit/KitIcon";
 import TpAwards from "@/components/site/TpAwards";

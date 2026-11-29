@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import Logo from "./Logo";
 import Icon from "./ui/Icon";
 import BrandIcon from "./ui/BrandIcon";

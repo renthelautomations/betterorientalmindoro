@@ -1,6 +1,6 @@
 "use client";
 import type { ReactNode } from "react";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import PageHead from "@/components/site/PageHead";
 import KitIcon, { type KitIconName } from "@/components/kit/KitIcon";
 import { T, useT } from "@/lib/i18n/i18n";

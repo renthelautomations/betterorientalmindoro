@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import TownEmblem from "@/components/kit/TownEmblem";
 import { T } from "@/lib/i18n/i18n";
 import { TPageHead } from "@/components/site/DynBits";

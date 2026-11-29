@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { ICONS, type IconKey } from "@/lib/brand";
 
 export default function IconTile({ icon }: { icon: IconKey }) {

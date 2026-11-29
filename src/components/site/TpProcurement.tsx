@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { T } from "@/lib/i18n/i18n";
 import { TF } from "./DynBits";
 import KitIcon from "@/components/kit/KitIcon";

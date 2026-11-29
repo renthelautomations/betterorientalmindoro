@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import TownEmblem from "@/components/kit/TownEmblem";
 import { StatCard } from "@/components/kit/Parts";
 import { Breadcrumbs, HotlineCard } from "@/components/kit/Ui";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import KitIcon, { type KitIconName } from "@/components/kit/KitIcon";
 import { CATEGORY_ICON, lookOf } from "./ServiceTile";
 import type { Service } from "@/lib/services";

@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 
 // ---------- Ranked horizontal bars ----------
 export type BarRow = { label: string; value: number; href?: string };

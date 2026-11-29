@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import Logo from "@/components/Logo";
 import KitIcon from "./KitIcon";
 import { T, LangToggle } from "@/lib/i18n/i18n";

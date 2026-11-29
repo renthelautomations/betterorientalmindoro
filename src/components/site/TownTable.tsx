@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import TownEmblem from "@/components/kit/TownEmblem";
 import { IncomeClass } from "@/components/stats/StatCard";
 import { T } from "@/lib/i18n/i18n";

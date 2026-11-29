@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import KitIcon from "./KitIcon";
 import { Halcon, Tamaraw } from "./Motifs";
 import { CopyButton } from "./Interactive";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { Badge } from "@/components/kit/Parts";
 import { FIESTA, FIESTA_DEEP, type PatternKey } from "@/components/kit/Patterns";
 import KitIcon, { type KitIconName } from "@/components/kit/KitIcon";

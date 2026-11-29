@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { T } from "@/lib/i18n/i18n";
 import { Crumbs } from "@/components/site/ProjectBits";
 import GovFlagCard from "@/components/site/GovFlagCard";

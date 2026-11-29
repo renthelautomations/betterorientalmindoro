@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import KitIcon from "@/components/kit/KitIcon";
 import { FIESTA } from "@/components/kit/Patterns";
 import { shapePath, type Brgy } from "@/lib/barangays";

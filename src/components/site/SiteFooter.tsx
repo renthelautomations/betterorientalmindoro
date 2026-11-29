@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import Logo from "@/components/Logo";
 import { Divider } from "@/components/kit/Motifs";
 import Icon from "@/components/ui/Icon";

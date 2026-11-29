@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { notFound } from "next/navigation";
 import { BayanCrumbs, BayanTitle } from "@/components/site/BayanBits";
 import TownStat from "@/components/stats/TownStat";

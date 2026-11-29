@@ -7,7 +7,7 @@ import { WinnersGrid } from "@/components/site/DynGrid";
 import WinnersViews from "@/components/site/WinnersViews";
 import { TBreadcrumbs, TF, TPageTitle } from "@/components/site/DynBits";
 import { T } from "@/lib/i18n/i18n";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import SurnameMap from "@/components/site/SurnameMap";
 import TownEmblem from "@/components/kit/TownEmblem";
 import KitIcon from "@/components/kit/KitIcon";

@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import type { ReactNode } from "react";
 import { Accordion, Breadcrumbs, Checklist, EmptyState } from "@/components/kit/Ui";
 import { Callout } from "@/components/kit/Parts";

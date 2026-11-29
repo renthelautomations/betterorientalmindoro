@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { usePathname } from "next/navigation";
 import KitIcon from "@/components/kit/KitIcon";
 import { T } from "@/lib/i18n/i18n";

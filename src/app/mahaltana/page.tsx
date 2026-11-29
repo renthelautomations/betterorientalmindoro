@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { Badge } from "@/components/kit/Parts";
 import { Divider } from "@/components/kit/Motifs";
 import KitIcon from "@/components/kit/KitIcon";

@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { PatternFill } from "@/components/kit/Patterns";
 import { T, useLang, useT } from "@/lib/i18n/i18n";
 import { TF } from "./DynBits";

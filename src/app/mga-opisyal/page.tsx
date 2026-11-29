@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { T } from "@/lib/i18n/i18n";
 import { TPageHead } from "@/components/site/DynBits";
 import { Group, Lead, OfficialsSource, Person } from "@/components/site/OfficialCards";

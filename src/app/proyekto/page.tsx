@@ -2,7 +2,7 @@ import BigDonut from "@/components/site/BigDonut";
 import { Suspense } from "react";
 import KitIcon from "@/components/kit/KitIcon";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import Pager from "@/components/site/Pager";
 import ProjectsTable from "@/components/site/ProjectsTable";
 import ProjectCard from "@/components/site/ProjectCard";

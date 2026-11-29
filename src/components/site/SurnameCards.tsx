@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { useRef, useState } from "react";
 import { TF } from "@/components/site/DynBits";
 import { T } from "@/lib/i18n/i18n";

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { FIESTA_DEEP } from "@/components/kit/Patterns";
 import { T } from "@/lib/i18n/i18n";
 import { townOfficials } from "@/lib/officials";

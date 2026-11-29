@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import type { ReactNode } from "react";
 import { ICONS, ICON_KEYS, type IconKey } from "@/lib/brand";
 import { STORIES_EN, STORIES_FIL, type Story } from "@/lib/stories";

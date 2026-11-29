@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { HeroBg, Divider } from "@/components/kit/Motifs";
 import { Button, PillarCard, StatCard, ServiceRow } from "@/components/kit/Parts";
 import { BarChart, Choropleth } from "@/components/kit/Charts";

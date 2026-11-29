@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { useMemo, useState } from "react";
 import TownEmblem from "@/components/kit/TownEmblem";
 import { useT } from "@/lib/i18n/i18n";

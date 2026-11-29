@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { T } from "@/lib/i18n/i18n";
 import { ConfChip, DocSummary, DocType, OfficialPdf, card } from "./GovProcBits";
 import { docConf, fieldValue, fmtDate, type DocView } from "@/lib/gov-proc";

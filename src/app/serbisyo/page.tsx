@@ -1,6 +1,6 @@
 import { CATEGORY_ICON, CategoryHeader, PatternStrip, lookOf } from "@/components/site/ServiceTile";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import SmartSearch from "@/components/site/SmartSearch";
 import Bilingual from "@/lib/i18n/Bilingual";
 import { T } from "@/lib/i18n/i18n";

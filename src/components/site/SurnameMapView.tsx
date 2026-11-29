@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { FIESTA as F } from "@/components/kit/Patterns";
 import { T, useT } from "@/lib/i18n/i18n";
 import { TF } from "./DynBits";

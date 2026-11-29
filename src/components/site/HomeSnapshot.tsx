@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import KitIcon, { type KitIconName } from "@/components/kit/KitIcon";
 import { PatternFill, FIESTA, FIESTA_DEEP } from "@/components/kit/Patterns";
 import LiveWeather from "./LiveWeather";

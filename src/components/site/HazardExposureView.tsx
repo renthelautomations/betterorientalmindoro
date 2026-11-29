@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { useState } from "react";
 import { T, useT } from "@/lib/i18n/i18n";
 import { FIESTA } from "@/components/kit/Patterns";

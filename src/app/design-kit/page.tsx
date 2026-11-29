@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { PatternFill, PATTERNS, FIESTA, FIESTA_DEEP, type PatternKey } from "@/components/kit/Patterns";
 import { Halcon, Tamaraw, Lake, Mangyan, Sun, Divider, DIVIDERS, HeroBg, BG_LABELS, type BgKey, type DividerKey } from "@/components/kit/Motifs";
 import KitIcon, { KIT_ICONS, type KitIconName } from "@/components/kit/KitIcon";

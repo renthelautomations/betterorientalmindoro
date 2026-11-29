@@ -1,7 +1,7 @@
 "use client";
 import { Divider } from "@/components/kit/Motifs";
 import { useMemo, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import MapLoader from "@/components/MapLoader";
 import KitIcon, { type KitIconName } from "@/components/kit/KitIcon";
 import { FIESTA } from "@/components/kit/Patterns";

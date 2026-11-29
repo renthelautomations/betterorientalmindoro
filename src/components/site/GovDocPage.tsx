@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import type { ReactNode } from "react";
 import KitIcon, { type KitIconName } from "@/components/kit/KitIcon";
 import { PatternFill } from "@/components/kit/Patterns";

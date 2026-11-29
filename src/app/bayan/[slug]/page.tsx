@@ -1,7 +1,7 @@
 import SplitSticky from "@/components/site/SplitSticky";
 import BigDonut from "@/components/site/BigDonut";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { notFound } from "next/navigation";
 import DynNote from "@/components/site/DynNote";
 import DynSurnames from "@/components/site/DynSurnames";

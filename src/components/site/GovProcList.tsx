@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import { useId, useMemo, useState } from "react";
 import KitIcon from "@/components/kit/KitIcon";
 import { TF as TF_ } from "./DynBits";

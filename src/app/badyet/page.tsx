@@ -2,7 +2,7 @@ import SmartSearch from "@/components/site/SmartSearch";
 import { getSearchItems } from "@/lib/search-index";
 import type { Metadata } from "next";
 import { DistrictCard, BadyetNotes, NoSpendBanner } from "@/components/site/BadyetDistrict";
-import Link from "next/link";
+import Link from "@/components/NoPrefetchLink";
 import KitIcon from "@/components/kit/KitIcon";
 import { FlagSvg } from "@/components/site/RedFlagsBits";
 import SourceLink from "@/components/ui/SourceLink";
