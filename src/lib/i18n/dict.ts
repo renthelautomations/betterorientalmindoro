@@ -5,6 +5,7 @@ import { HOME } from "./dict/home";
 import { BAYAN } from "./dict/bayan";
 import { PROYEKTO } from "./dict/proyekto";
 import { FINANCE } from "./dict/finance";
+import { AROUND } from "./dict/around";
 import { DYN } from "./dict/dyn";
 import { ESTAT } from "./dict/estat";
 import { DOCS } from "./dict/docs";
@@ -27,5 +28,5 @@ import { LAW } from "./dict/laws";
 import { IA } from "./dict/ia";
 import { HZ } from "./dict/hazard";
 
-export const DICT = { ...BASE, ...HOME, ...BAYAN, ...PROYEKTO, ...FINANCE, ...DYN, ...ESTAT, ...DOCS, ...UXA, ...UXB, ...UXC, ...UXD, ...MENU, ...RF, ...TP, ...GOVA, ...GOVB, ...GOVC, ...LGU, ...VOL, ...OFF, ...HZ, ...HER, ...BRG, ...LAW, ...IA } as const satisfies Record<string, readonly [string, string]>;
+export const DICT = { ...BASE, ...HOME, ...BAYAN, ...PROYEKTO, ...FINANCE, ...DYN, ...ESTAT, ...DOCS, ...UXA, ...UXB, ...UXC, ...UXD, ...MENU, ...RF, ...TP, ...GOVA, ...GOVB, ...GOVC, ...LGU, ...VOL, ...OFF, ...HZ, ...HER, ...BRG, ...LAW, ...IA, ...AROUND } as const satisfies Record<string, readonly [string, string]>;
 export type DictKey = keyof typeof DICT;

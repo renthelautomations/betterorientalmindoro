@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-export type Municipality = { slug: string; name: string; pcode: string; areaKm2: number; isCity: boolean };
+export type Municipality = { slug: string; name: string; pcode: string; psgc: string; areaKm2: number; isCity: boolean };
 
 type Fc = { features: { properties: Record<string, string | number> }[] };
 const load = (f: string): Fc => JSON.parse(readFileSync(join(process.cwd(), "public/data", `${f}.geojson`), "utf8"));
@@ -22,7 +22,7 @@ export function getMunicipalities(): Municipality[] {
   ]
     .map(({ f, isCity }) => {
       const name = clean(String(f.properties.ADM3_EN));
-      return { slug: slugify(name), name, pcode: String(f.properties.ADM3_PCODE), areaKm2: Math.round(Number(f.properties.AREA_SQKM)), isCity };
+      return { slug: slugify(name), name, pcode: String(f.properties.ADM3_PCODE), psgc: String(f.properties.psgc_code), areaKm2: Math.round(Number(f.properties.AREA_SQKM)), isCity };
     })
     .sort((a, b) => a.name.localeCompare(b.name));
   return cache;

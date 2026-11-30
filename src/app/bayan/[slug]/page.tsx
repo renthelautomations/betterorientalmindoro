@@ -29,6 +29,7 @@ import LguDirectory from "@/components/site/LguDirectory";
 import { getLguDirectory } from "@/lib/lgu-directory";
 import LguContactCard from "@/components/site/LguContactCard";
 import TownHazard from "@/components/site/TownHazard";
+import TownAround from "@/components/site/TownAround";
 import TownOfficials from "@/components/site/TownOfficials";
 import ProjectRow from "@/components/site/ProjectRow";
 import { getProjects } from "@/lib/projects";
@@ -99,6 +100,7 @@ export default async function Bayan({ params }: PageProps<"/bayan/[slug]">) {
             <TownStat label="finance.brgy" value={fmtInt(nBrgy)} hint={<T k="bayan.brgy.lc" />} icon="pin" color={FIESTA.navy} share={rel(nBrgy, maxBrgy)} barLabel="uxc.vsbig" />
           </div>
         </div>
+        <TownAround psgc={m.psgc} />
       </div>
     ) },
     { id: "hotlines", label: "town.hotlines", badge: String(local.length + province.length), panel: (

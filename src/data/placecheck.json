@@ -1,0 +1,528 @@
+{
+  "source": "https://placecheck.bettergov.ph",
+  "mcp": "https://placecheck.bettergov.ph/mcp",
+  "fetchedAt": "2026-11-30",
+  "notes": {
+    "facilities": "Counts of what is mapped (OpenStreetMap schools and shops) or listed (UP WebGIS health facilities) for the whole area.",
+    "povertyProvince": "Population-weighted average of the town estimates, not a PSA provincial estimate."
+  },
+  "province": {
+    "psgc": "1705200000",
+    "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/",
+    "census2020": null,
+    "facilities": {
+      "schools": 606,
+      "hospitals": 19,
+      "healthFacilities": 393,
+      "shopsAndServices": 214,
+      "per10k": {
+        "schools": 6.7,
+        "hospitals": 0.21,
+        "healthFacilities": 4.3
+      }
+    },
+    "poverty": {
+      "scope": "province",
+      "year": 2023,
+      "incidencePct": 19.8,
+      "ci90Pct": null
+    }
+  },
+  "lgus": {
+    "1705201000": {
+      "psgc": "1705201000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705201000/",
+      "census2020": {
+        "total": 39817,
+        "male": 20470,
+        "female": 19347,
+        "age0to14": 12469,
+        "age15to64": 25077,
+        "age65plus": 2271,
+        "medianAge": 24.4
+      },
+      "facilities": {
+        "schools": 37,
+        "hospitals": 0,
+        "healthFacilities": 23,
+        "shopsAndServices": 0,
+        "per10k": {
+          "schools": 9.3,
+          "hospitals": 0,
+          "healthFacilities": 5.8
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 25.9,
+        "ci90Pct": [
+          22.61,
+          29.19
+        ]
+      }
+    },
+    "1705202000": {
+      "psgc": "1705202000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705202000/",
+      "census2020": {
+        "total": 42671,
+        "male": 21569,
+        "female": 21102,
+        "age0to14": 14361,
+        "age15to64": 25869,
+        "age65plus": 2441,
+        "medianAge": 23.6
+      },
+      "facilities": {
+        "schools": 28,
+        "hospitals": 0,
+        "healthFacilities": 12,
+        "shopsAndServices": 44,
+        "per10k": {
+          "schools": 6.6,
+          "hospitals": 0,
+          "healthFacilities": 2.8
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 20.63,
+        "ci90Pct": [
+          16.7,
+          24.56
+        ]
+      }
+    },
+    "1705203000": {
+      "psgc": "1705203000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705203000/",
+      "census2020": {
+        "total": 76973,
+        "male": 39088,
+        "female": 37885,
+        "age0to14": 26250,
+        "age15to64": 46761,
+        "age65plus": 3962,
+        "medianAge": 23
+      },
+      "facilities": {
+        "schools": 52,
+        "hospitals": 2,
+        "healthFacilities": 31,
+        "shopsAndServices": 15,
+        "per10k": {
+          "schools": 6.8,
+          "hospitals": 0.26,
+          "healthFacilities": 4
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 21.12,
+        "ci90Pct": [
+          16.89,
+          25.34
+        ]
+      }
+    },
+    "1705204000": {
+      "psgc": "1705204000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705204000/",
+      "census2020": {
+        "total": 44366,
+        "male": 22636,
+        "female": 21730,
+        "age0to14": 16666,
+        "age15to64": 25947,
+        "age65plus": 1753,
+        "medianAge": 20.8
+      },
+      "facilities": {
+        "schools": 40,
+        "hospitals": 1,
+        "healthFacilities": 14,
+        "shopsAndServices": 3,
+        "per10k": {
+          "schools": 9,
+          "hospitals": 0.23,
+          "healthFacilities": 3.2
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 37.66,
+        "ci90Pct": [
+          32.93,
+          42.38
+        ]
+      }
+    },
+    "1705205000": {
+      "psgc": "1705205000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705205000/",
+      "census2020": {
+        "total": 145786,
+        "male": 72808,
+        "female": 72978,
+        "age0to14": 41513,
+        "age15to64": 95751,
+        "age65plus": 8522,
+        "medianAge": 26.5
+      },
+      "facilities": {
+        "schools": 74,
+        "hospitals": 6,
+        "healthFacilities": 61,
+        "shopsAndServices": 54,
+        "per10k": {
+          "schools": 5.1,
+          "hospitals": 0.41,
+          "healthFacilities": 4.2
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 6.18,
+        "ci90Pct": [
+          4.7,
+          7.65
+        ]
+      }
+    },
+    "1705206000": {
+      "psgc": "1705206000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705206000/",
+      "census2020": {
+        "total": 50496,
+        "male": 25447,
+        "female": 25049,
+        "age0to14": 16147,
+        "age15to64": 31529,
+        "age65plus": 2820,
+        "medianAge": 24.9
+      },
+      "facilities": {
+        "schools": 34,
+        "hospitals": 0,
+        "healthFacilities": 25,
+        "shopsAndServices": 18,
+        "per10k": {
+          "schools": 6.7,
+          "hospitals": 0,
+          "healthFacilities": 5
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 22.78,
+        "ci90Pct": [
+          18.6,
+          26.96
+        ]
+      }
+    },
+    "1705207000": {
+      "psgc": "1705207000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705207000/",
+      "census2020": {
+        "total": 59114,
+        "male": 30166,
+        "female": 28948,
+        "age0to14": 21926,
+        "age15to64": 34685,
+        "age65plus": 2503,
+        "medianAge": 20.8
+      },
+      "facilities": {
+        "schools": 36,
+        "hospitals": 0,
+        "healthFacilities": 16,
+        "shopsAndServices": 0,
+        "per10k": {
+          "schools": 6.1,
+          "hospitals": 0,
+          "healthFacilities": 2.7
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 42.6,
+        "ci90Pct": [
+          39.62,
+          45.59
+        ]
+      }
+    },
+    "1705208000": {
+      "psgc": "1705208000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705208000/",
+      "census2020": {
+        "total": 109587,
+        "male": 55859,
+        "female": 53728,
+        "age0to14": 34023,
+        "age15to64": 69015,
+        "age65plus": 6549,
+        "medianAge": 25.2
+      },
+      "facilities": {
+        "schools": 85,
+        "hospitals": 1,
+        "healthFacilities": 55,
+        "shopsAndServices": 2,
+        "per10k": {
+          "schools": 7.8,
+          "hospitals": 0.09,
+          "healthFacilities": 5
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 19.82,
+        "ci90Pct": [
+          16.34,
+          23.29
+        ]
+      }
+    },
+    "1705209000": {
+      "psgc": "1705209000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705209000/",
+      "census2020": {
+        "total": 90383,
+        "male": 45601,
+        "female": 44782,
+        "age0to14": 27691,
+        "age15to64": 57287,
+        "age65plus": 5405,
+        "medianAge": 25
+      },
+      "facilities": {
+        "schools": 54,
+        "hospitals": 3,
+        "healthFacilities": 36,
+        "shopsAndServices": 22,
+        "per10k": {
+          "schools": 6,
+          "hospitals": 0.33,
+          "healthFacilities": 4
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 15.9,
+        "ci90Pct": [
+          13.69,
+          18.12
+        ]
+      }
+    },
+    "1705210000": {
+      "psgc": "1705210000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705210000/",
+      "census2020": {
+        "total": 35455,
+        "male": 18149,
+        "female": 17306,
+        "age0to14": 10677,
+        "age15to64": 22556,
+        "age65plus": 2222,
+        "medianAge": 25.8
+      },
+      "facilities": {
+        "schools": 30,
+        "hospitals": 0,
+        "healthFacilities": 20,
+        "shopsAndServices": 5,
+        "per10k": {
+          "schools": 8.5,
+          "hospitals": 0,
+          "healthFacilities": 5.6
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 22.27,
+        "ci90Pct": [
+          18.9,
+          25.65
+        ]
+      }
+    },
+    "1705211000": {
+      "psgc": "1705211000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705211000/",
+      "census2020": {
+        "total": 41961,
+        "male": 21357,
+        "female": 20604,
+        "age0to14": 13180,
+        "age15to64": 26840,
+        "age65plus": 1941,
+        "medianAge": 24.9
+      },
+      "facilities": {
+        "schools": 26,
+        "hospitals": 1,
+        "healthFacilities": 12,
+        "shopsAndServices": 20,
+        "per10k": {
+          "schools": 6.2,
+          "hospitals": 0.24,
+          "healthFacilities": 2.9
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 9.36,
+        "ci90Pct": [
+          6.76,
+          11.96
+        ]
+      }
+    },
+    "1705212000": {
+      "psgc": "1705212000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705212000/",
+      "census2020": {
+        "total": 58849,
+        "male": 29818,
+        "female": 29031,
+        "age0to14": 19760,
+        "age15to64": 36078,
+        "age65plus": 3011,
+        "medianAge": 22.7
+      },
+      "facilities": {
+        "schools": 32,
+        "hospitals": 1,
+        "healthFacilities": 16,
+        "shopsAndServices": 4,
+        "per10k": {
+          "schools": 5.4,
+          "hospitals": 0.17,
+          "healthFacilities": 2.7
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 24.38,
+        "ci90Pct": [
+          22.16,
+          26.61
+        ]
+      }
+    },
+    "1705213000": {
+      "psgc": "1705213000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705213000/",
+      "census2020": {
+        "total": 19121,
+        "male": 9785,
+        "female": 9336,
+        "age0to14": 6454,
+        "age15to64": 11650,
+        "age65plus": 1017,
+        "medianAge": 23.6
+      },
+      "facilities": {
+        "schools": 15,
+        "hospitals": 0,
+        "healthFacilities": 8,
+        "shopsAndServices": 5,
+        "per10k": {
+          "schools": 7.8,
+          "hospitals": 0,
+          "healthFacilities": 4.2
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 25.34,
+        "ci90Pct": [
+          19.35,
+          31.33
+        ]
+      }
+    },
+    "1705214000": {
+      "psgc": "1705214000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705214000/",
+      "census2020": {
+        "total": 41585,
+        "male": 21101,
+        "female": 20484,
+        "age0to14": 12672,
+        "age15to64": 26458,
+        "age65plus": 2455,
+        "medianAge": 25.5
+      },
+      "facilities": {
+        "schools": 29,
+        "hospitals": 1,
+        "healthFacilities": 28,
+        "shopsAndServices": 13,
+        "per10k": {
+          "schools": 7,
+          "hospitals": 0.24,
+          "healthFacilities": 6.7
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 18.47,
+        "ci90Pct": [
+          16.29,
+          20.65
+        ]
+      }
+    },
+    "1705215000": {
+      "psgc": "1705215000",
+      "placecheckUrl": "https://placecheck.bettergov.ph/places/1700000000/1705200000/1705215000/",
+      "census2020": {
+        "total": 52175,
+        "male": 26304,
+        "female": 25871,
+        "age0to14": 16679,
+        "age15to64": 32427,
+        "age65plus": 3069,
+        "medianAge": 24.8
+      },
+      "facilities": {
+        "schools": 34,
+        "hospitals": 3,
+        "healthFacilities": 36,
+        "shopsAndServices": 9,
+        "per10k": {
+          "schools": 6.5,
+          "hospitals": 0.57,
+          "healthFacilities": 6.9
+        }
+      },
+      "poverty": {
+        "scope": "city or municipality",
+        "year": 2023,
+        "incidencePct": 13.36,
+        "ci90Pct": [
+          10.79,
+          15.93
+        ]
+      }
+    }
+  }
+}
