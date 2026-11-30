@@ -45,3 +45,8 @@ next-env.d.ts
 .superpowers/
 
 .superpowers/
+
+# OpenNext / Cloudflare
+.open-next
+.dev.vars
+.wrangler

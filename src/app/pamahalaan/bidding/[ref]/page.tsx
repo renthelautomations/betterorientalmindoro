@@ -9,8 +9,7 @@ import { card, linkPill } from "@/components/site/GovProcBits";
 import { docsOfProject, getAllFlags, getCard, projectSlugs } from "@/lib/gov-proc-data";
 import { flagsForProject } from "@/lib/gov-flags";
 
-// Long-tail pages render on first visit and are then cached; prerendering all of them blew the free-tier ISR quota.
-export const generateStaticParams = () => projectSlugs().slice(0, 20).map((ref) => ({ ref }));
+export const generateStaticParams = () => projectSlugs().map((ref) => ({ ref }));
 
 export async function generateMetadata({ params }: PageProps<"/pamahalaan/bidding/[ref]">): Promise<Metadata> {
   const c = getCard((await params).ref);

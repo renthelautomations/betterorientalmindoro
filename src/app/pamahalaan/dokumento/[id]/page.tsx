@@ -5,8 +5,7 @@ import { DocBody } from "@/components/site/GovProcDoc";
 import { getDoc, getDocs, neighbours } from "@/lib/gov-proc-data";
 import { slugRef } from "@/lib/gov-proc";
 
-// Long-tail pages render on first visit and are then cached; prerendering all of them blew the free-tier ISR quota.
-export const generateStaticParams = () => getDocs().slice(0, 20).map((d) => ({ id: d.id }));
+export const generateStaticParams = () => getDocs().map((d) => ({ id: d.id }));
 
 export async function generateMetadata({ params }: PageProps<"/pamahalaan/dokumento/[id]">): Promise<Metadata> {
   const d = getDoc((await params).id);
